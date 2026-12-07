@@ -937,3 +937,17 @@ nav a:hover { color: var(--white); text-decoration: underline; }
   .gp-date { font-size: 1.7rem; }
 }
 .prog .outline { margin-bottom: 0; }
+
+/* Tighter spacing across all pages */
+:root { --space: clamp(36px, 4.2vw, 60px); }
+.hero { padding-bottom: clamp(36px, 4vw, 56px); }
+.subnav { padding: 20px 0 0; }
+.meet { padding-top: clamp(20px, 2.4vw, 30px); }
+.meet-inner { padding-bottom: 0; }
+#support { padding-top: clamp(28px, 3vw, 40px); }
+.subnav + .section { padding-top: clamp(28px, 3vw, 40px); }
+.contact { padding-bottom: clamp(32px, 4vw, 48px); }
+@media (max-width: 640px) {
+  .subnav { padding-top: 16px; }
+  .hero { padding-bottom: 24px; }
+}
