@@ -841,3 +841,11 @@ nav a:hover { color: var(--white); text-decoration: underline; }
 /* Workshops/Training: page menu directly under the landing section */
 .t-ws .subnav-inner, .t-tr .subnav-inner { border-top: 0; }
 .t-ws .subnav, .t-tr .subnav { background: var(--mist); }
+/* Top bar: logo left, areas centred, language toggle right */
+.topbar .hero-bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+.topbar .hero-bar .brand { justify-self: start; }
+.topbar .doors { margin: 0; justify-self: center; }
+.topbar .hero-bar nav { justify-self: end; }
+@media (max-width: 640px) {
+  .topbar .hero-bar { grid-template-columns: 1fr auto; }
+}
