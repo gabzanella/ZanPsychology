@@ -838,3 +838,6 @@ nav a:hover { color: var(--white); text-decoration: underline; }
   .content-head { flex-direction: column; align-items: flex-start; gap: 0; }
   .orgs { text-align: left; }
 }
+/* Workshops/Training: page menu directly under the landing section */
+.t-ws .subnav-inner, .t-tr .subnav-inner { border-top: 0; }
+.t-ws .subnav, .t-tr .subnav { background: var(--mist); }
