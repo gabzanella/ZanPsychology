@@ -907,3 +907,10 @@ nav a:hover { color: var(--white); text-decoration: underline; }
   .subnav a:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 .subnav-inner { width: calc(100% - 2 * var(--gutter)); margin-left: auto; margin-right: auto; }
+/* Page menu: slim / light */
+.subnav-inner { border-radius: 10px; }
+.subnav a { padding: 10px 8px; font-family: var(--body); font-weight: 500; font-size: .95rem; color: var(--slate); }
+.subnav a:hover { color: var(--ink); text-decoration: none; }
+@media (max-width: 640px) {
+  .subnav a { padding: 10px 14px; font-size: .9rem; justify-content: center; }
+}
