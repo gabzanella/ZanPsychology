@@ -914,3 +914,26 @@ nav a:hover { color: var(--white); text-decoration: underline; }
 @media (max-width: 640px) {
   .subnav a { padding: 10px 14px; font-size: .9rem; justify-content: center; }
 }
+
+/* Training: each course beside its next online group */
+.prog { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 20px; margin-bottom: 24px; align-items: stretch; }
+.prog .course { height: 100%; }
+.group-panel { background: var(--dusk); color: var(--lilac); border-radius: 20px; padding: 30px; display: flex; flex-direction: column; }
+.gp-label { font-family: var(--display); font-weight: 700; font-size: .95rem; color: rgba(255,255,255,.7); margin: 0; }
+.gp-date { font-family: var(--display); font-weight: 800; font-size: 2rem; line-height: 1.15; color: var(--white); margin: 2px 0 10px; }
+.gp-format { font-size: .95rem; color: rgba(255,255,255,.75); margin: 0 0 18px; }
+.gp-fees { margin: 0 0 22px; border-top: 1px solid rgba(255,255,255,.16); }
+.gp-fees > div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.16); }
+.gp-fees dt { font-family: var(--display); font-weight: 700; color: var(--white); }
+.gp-fees dt span { display: block; font-family: var(--body); font-weight: 400; font-size: .85rem; color: rgba(255,255,255,.65); }
+.gp-fees dd { margin: 0; font-family: var(--display); font-weight: 800; font-size: 1.4rem; color: var(--white); }
+.group-panel .btn { margin-top: auto; text-align: center; }
+.included { margin-top: 12px; }
+.included h3 { font-size: 1.05rem; margin: 0 0 .7em; }
+.included .ev-tags li { background: var(--white); border: 1px solid rgba(0,0,0,.08); font-size: .85rem; padding: 8px 13px; }
+@media (max-width: 860px) {
+  .prog { grid-template-columns: 1fr; gap: 12px; margin-bottom: 32px; }
+  .group-panel { padding: 24px; }
+  .gp-date { font-size: 1.7rem; }
+}
+.prog .outline { margin-bottom: 0; }

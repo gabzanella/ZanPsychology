@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/zan.css?v=n5" />
+  <link rel="stylesheet" href="assets/css/zan.css?v=n6" />
 </head>
 <body class="t-tr">
 
@@ -72,15 +72,15 @@
 
     <nav class="subnav" aria-label="Training & Courses">
       <div class="wrap subnav-inner">
-        <a href="#programmes"><span>Programmes</span></a><a href="#cohort"><span>Next cohort</span></a><a href="#orgs"><span>For organisations</span></a><a href="#content"><span>Talks</span></a><a href="#about"><span>About</span></a>
+        <a href="#programmes"><span>Programmes</span></a><a href="#orgs"><span>For organisations</span></a><a href="#content"><span>Talks</span></a><a href="#about"><span>About</span></a>
       </div>
     </nav>
 
     <section id="programmes" class="section">
       <div class="wrap">
         <h2>Programmes</h2>
-        <p class="sec-intro">For psychologists, therapists and mental health professionals. Each course is 8 hours: four live 2-hour sessions over four weeks, plus materials to use in your own practice.</p>
-        <div class="courses">
+        <p class="sec-intro">For psychologists, therapists and mental health professionals. Each course is 8 hours in a small online group, with materials to use in your own practice.</p>
+        <div class="prog" id="innovation">
           <article class="course">
             <h3>Innovation in psychotherapy</h3>
             <p class="ev-sub">Digital tools, outcome monitoring and new insights from research</p>
@@ -91,8 +91,20 @@
               <li>Reading your data: feedback-informed treatment</li>
               <li>New insights from research and network approaches</li>
             </ol>
-            <a class="btn btn-dark" href="#cohort">Join the registration list</a>
           </article>
+          <aside class="group-panel" aria-label="Next online group: Innovation in psychotherapy">
+            <p class="gp-label">Next online group</p>
+            <p class="gp-date">April 2027</p>
+            <p class="gp-format">4 weekly live sessions of 2 hours, on Zoom, in English</p>
+            <dl class="gp-fees">
+              <div><dt>Per person</dt><dd>€240</dd></div>
+              <div><dt>Early registration<span>until 31 March</span></dt><dd>€200</dd></div>
+            </dl>
+            <a class="btn btn-light" href="mailto:contact@zanpsychology.com?subject=Registration%20list%3A%20Innovation%20in%20psychotherapy">Join the registration list</a>
+          </aside>
+        </div>
+
+        <div class="prog" id="affirmative">
           <article class="course">
             <h3>Affirmative ACT and Schema Therapy</h3>
             <p class="ev-sub">Techniques for supporting LGBTQIA+ individuals</p>
@@ -103,45 +115,29 @@
               <li>Schemas and modes in LGBTQIA+ experiences</li>
               <li>Case work, ethics and your own blind spots</li>
             </ol>
-            <a class="btn btn-dark" href="#cohort">Join the registration list</a>
           </article>
+          <aside class="group-panel" aria-label="Next online group: Affirmative ACT and Schema Therapy">
+            <p class="gp-label">Next online group</p>
+            <p class="gp-date">June 2027</p>
+            <p class="gp-format">4 weekly live sessions of 2 hours, on Zoom, in English</p>
+            <dl class="gp-fees">
+              <div><dt>Per person</dt><dd>€240</dd></div>
+              <div><dt>Early registration<span>until 31 May</span></dt><dd>€200</dd></div>
+            </dl>
+            <a class="btn btn-light" href="mailto:contact@zanpsychology.com?subject=Registration%20list%3A%20Affirmative%20ACT%20and%20Schema%20Therapy">Join the registration list</a>
+          </aside>
         </div>
-      </div>
-    </section>
 
-    <section id="cohort" class="section section-tint">
-      <div class="wrap split">
-        <div class="split-head">
-          <h2>Next online cohort</h2>
-          <p>Both courses start in mid-February 2027, in small online groups. Join the registration list and you'll get the dates, the full programme and a link to sign up before places open to everyone.</p>
-          <h3>What's included</h3>
-          <ul class="who-list">
-            <li>Four live sessions of 2 hours, once a week</li>
-            <li>Recordings of each session</li>
-            <li>Templates for routine outcome monitoring (ROM)</li>
-            <li>Worksheets and slides to use with clients</li>
-            <li>Certificate of attendance (8 hours)</li>
+        <div class="included">
+          <h3>Every course includes</h3>
+          <ul class="ev-tags">
+            <li>Recordings of each session</li><li>Templates for routine outcome monitoring (ROM)</li><li>Worksheets and slides</li><li>Certificate of attendance (8 hours)</li>
           </ul>
         </div>
-        <div class="fee-panel">
-          <ul class="fee-tags" aria-label="Course format"><li>Online</li><li>Live</li><li>In English</li><li>8 hours</li></ul>
-          <dl class="fees">
-            <div>
-              <dt>Online cohort<span class="fee-note">Tuesdays 18:00–20:00 CET, from 16 Feb</span></dt>
-              <dd><span class="price">€240</span><span class="per">per person</span></dd>
-            </div>
-            <div>
-              <dt>Early registration<span class="fee-note">Until 31 January</span></dt>
-              <dd><span class="price">€200</span></dd>
-            </div>
-          </dl>
-          <a class="btn btn-dark" href="#">Join the registration list</a>
-          <a class="btn btn-soft btn-icon" href="mailto:contact@zanpsychology.com?subject=Courses"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3.5 6.5l8.5 6.5 8.5-6.5"></path></svg>Send an email</a>
-        </div>
       </div>
     </section>
 
-    <section id="orgs" class="section">
+    <section id="orgs" class="section section-tint">
       <div class="wrap orgs">
         <h2>For organisations</h2>
         <p>Both courses are available on demand for universities, clinics, NGOs and teams. Dates, length and focus can be adapted to your group, online or in person, in English or Portuguese.</p>
@@ -149,7 +145,7 @@
       </div>
     </section>
 
-    <section id="content" class="section section-tint">
+    <section id="content" class="section">
       <div class="wrap">
         <div class="content-head">
           <div>
