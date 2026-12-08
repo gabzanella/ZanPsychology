@@ -951,3 +951,65 @@ nav a:hover { color: var(--white); text-decoration: underline; }
   .subnav { padding-top: 16px; }
   .hero { padding-bottom: 24px; }
 }
+
+/* ===== Fourth area: Student Support (warm sand) ===== */
+.doors .d-st i { background: #e8c56f; }
+.doors .ds { display: none; }
+@media (max-width: 1180px) { .topbar .doors .dl { display: none; } .topbar .doors .ds { display: inline; } }
+@media (max-width: 640px) {
+  .doors-m .doors .dl { display: none; } .doors-m .doors .ds { display: inline; }
+  .doors-m .doors a { padding: 6px 9px; gap: 5px; }
+}
+.t-st { --dusk: #2c2418; --dusk-2: #3c3222; --mist: #f8f4ec; --tint: #efe4cd; --lilac: #f0dcae; --heather: #855f1d; --ink: #2c2418; }
+.t-st .topbar .hero-bar { background: rgba(68, 54, 33, 0.95); border-color: rgba(240,220,174,.18); }
+.t-st .doors { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.16); }
+.t-st .doors a:not(.on) { color: rgba(255,255,255,.66); }
+.t-st .l1 .shape, .t-st .l2 .shape, .t-st .l3 .shape { background: rgba(240,220,174,.08); }
+.t-st .brand-mark .m3 { fill: rgba(240,220,174,.18); }
+.t-st .btn-mail { border-color: rgba(255,255,255,.45); }
+@media (max-width: 640px) { .t-st .topbar .hero-bar { background: #443621; } }
+
+/* Who it's for */
+.for-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.for-list li { display: flex; align-items: center; gap: 16px; margin: 0; padding: 14px 18px; background: var(--white); border-radius: 14px; border: 1px solid rgba(0,0,0,.06); font-family: var(--display); font-weight: 600; font-size: 1.08rem; color: var(--ink); }
+.for-list li::before { content: none; }
+.fi { flex: none; width: 42px; height: 42px; border-radius: 12px; background: var(--tint); color: var(--heather); display: inline-flex; align-items: center; justify-content: center; }
+.fi svg { width: 22px; height: 22px; }
+/* What's included */
+.inc-cards { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+.inc { background: var(--white); border-radius: 18px; padding: 26px; border: 1px solid rgba(0,0,0,.05); }
+.inc h3 { font-size: 1.2rem; margin: 16px 0 .3em; }
+.inc p { margin: 0; color: var(--slate); }
+/* How it works: horizontal steps */
+.steps-h { list-style: none; margin: 1.4em 0 0; padding: 0; counter-reset: st; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px; }
+.steps-h li { counter-increment: st; margin: 0; padding-top: 18px; border-top: 2px solid var(--tint); display: flex; flex-direction: column; gap: 6px; position: relative; }
+.steps-h li::before { content: counter(st); width: 36px; height: 36px; border-radius: 50%; background: var(--dusk); color: var(--lilac); font-family: var(--display); font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
+.steps-h strong { font-family: var(--display); font-size: 1.15rem; color: var(--ink); }
+.steps-h span { color: var(--slate); }
+.fee-extra { font-size: .95rem; color: var(--slate); margin: -4px 0 18px; }
+/* Scope box */
+.scope { margin-top: 26px; padding: 18px 20px; border-radius: 14px; background: var(--tint); border-left: 3px solid var(--heather); }
+.scope h3 { font-size: 1.02rem; margin: 0 0 .4em; }
+.scope p { font-size: .97rem; color: var(--slate); margin: 0 0 .5em; }
+.scope .scope-112 { margin: 0; font-weight: 600; color: var(--ink); }
+/* FAQ uses the accordion style, a bit smaller */
+.faq summary { font-size: 1.15rem; }
+.faq details p { padding-left: calc(1.15rem * 1.6); }
+/* Small student card on the Therapy page */
+.student-card { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; row-gap: 6px; margin-top: 18px; padding: 14px 16px; border-radius: 14px; background: #f8f2e4; border: 1px solid #ecdcb8; text-decoration: none; color: var(--slate); font-size: .93rem; line-height: 1.45; }
+.student-card .sc-dot { width: 10px; height: 10px; border-radius: 50%; background: #e8c56f; margin-top: 6px; grid-row: 1 / span 2; }
+.student-card strong { color: var(--ink); font-family: var(--display); }
+.student-card .sc-link { font-family: var(--display); font-weight: 700; color: #855f1d; }
+.student-card:hover { border-color: #d9bd7e; }
+.student-card:hover .sc-link { text-decoration: underline; }
+@media (max-width: 860px) {
+  .inc-cards { grid-template-columns: 1fr; gap: 12px; }
+  .steps-h { grid-template-columns: 1fr; gap: 0; }
+  .steps-h li { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 4px 14px; padding: 16px 0; border-top: 1px solid rgba(0,0,0,.1); }
+  .steps-h li::before { margin: 0; }
+  .steps-h span { flex-basis: 100%; padding-left: 50px; }
+}
+@media (max-width: 640px) { .for-list li { font-size: 1rem; padding: 12px 14px; } }
+@media (max-width: 640px) {
+  .t-st .hero h1 .h1-lead { white-space: normal; font-size: clamp(2rem, 9vw, 2.5rem); line-height: 1.08; display: block; }
+}
