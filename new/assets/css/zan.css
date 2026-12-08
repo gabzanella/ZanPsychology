@@ -1021,3 +1021,16 @@ nav a:hover { color: var(--white); text-decoration: underline; }
 .t-st .l1 .shape, .t-st .l2 .shape, .t-st .l3 .shape { background: rgba(243,210,126,.08); }
 .t-st .brand-mark .m3 { fill: rgba(243,210,126,.18); }
 @media (max-width: 640px) { .t-st .topbar .hero-bar { background: #48381a; } }
+
+/* Student Support: bright caramel (mid-tone landing, white text) */
+.t-st { --dusk: #9b7431; --dusk-2: #8a6629; --mist: #fcf8ef; --tint: #f6ead0; --lilac: #fdedc6; --heather: #855f1d; --ink: #30250f; }
+.t-st .topbar .hero-bar { background: rgba(155, 116, 49, 0.96); border-color: rgba(253,237,198,.28); }
+.t-st .hero .lede { color: #fff8e6; }
+.t-st .btn-light, .t-st .btn-soft, .t-st .doors a.on, .t-st .nav-cta a { color: #30250f; }
+.t-st .doors { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.22); }
+.t-st .doors a:not(.on) { color: rgba(255,255,255,.82); }
+.t-st .l1 .shape, .t-st .l2 .shape, .t-st .l3 .shape { background: rgba(253,237,198,.1); }
+.t-st .brand-mark .m3 { fill: rgba(253,237,198,.2); }
+.t-st .footer { background: #30250f; }
+.doors .d-st i, .student-card .sc-dot { background: #f0c869; }
+@media (max-width: 640px) { .t-st .topbar .hero-bar { background: #9b7431; } }
