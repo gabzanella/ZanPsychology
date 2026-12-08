@@ -1013,3 +1013,11 @@ nav a:hover { color: var(--white); text-decoration: underline; }
 @media (max-width: 640px) {
   .t-st .hero h1 .h1-lead { white-space: normal; font-size: clamp(2rem, 9vw, 2.5rem); line-height: 1.08; display: block; }
 }
+
+/* Palette F: brighter honey for Student Support */
+.t-st { --dusk: #30250f; --dusk-2: #41331a; --mist: #fcf8ee; --tint: #f6e8c8; --lilac: #f3d27e; --heather: #855f1d; --ink: #30250f; }
+.doors .d-st i, .student-card .sc-dot { background: #f0c869; }
+.t-st .topbar .hero-bar { background: rgba(72, 56, 26, 0.95); border-color: rgba(243,210,126,.2); }
+.t-st .l1 .shape, .t-st .l2 .shape, .t-st .l3 .shape { background: rgba(243,210,126,.08); }
+.t-st .brand-mark .m3 { fill: rgba(243,210,126,.18); }
+@media (max-width: 640px) { .t-st .topbar .hero-bar { background: #48381a; } }
