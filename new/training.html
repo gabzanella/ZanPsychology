@@ -41,7 +41,7 @@
       <nav aria-label="Main">
         <ul>
           <li class="nav-contact"><a href="#contact">Contact</a></li>
-          <li class="nav-lt"><div class="lang-toggle" aria-label="Language"><span class="on" aria-current="true">EN</span><a href="https://gabrielzanella.com/" hreflang="pt-BR" lang="pt-BR" aria-label="Português (Brasil)">BR</a></div></li>
+          <!-- BR link disabled for now: <li class="nav-lt"><div class="lang-toggle" aria-label="Language"><span class="on" aria-current="true">EN</span><a href="https://gabrielzanella.com/" hreflang="pt-BR" lang="pt-BR" aria-label="Português (Brasil)">BR</a></div></li> -->
         </ul>
       </nav>
     </div>
@@ -226,34 +226,6 @@
     </div>
   </footer>
 
-  <div class="lang-banner" id="lang-banner" lang="pt-BR" role="region" aria-label="Idioma" hidden>
-    <p>Prefere atendimento em português? <a href="https://gabrielzanella.com/" hreflang="pt-BR">Clique aqui</a></p>
-    <button type="button" class="lang-close" aria-label="Fechar">×</button>
-  </div>
-  <script>
-  (function () {
-    var el = document.getElementById('lang-banner');
-    if (!el) return;
-    var key = 'zanLangBannerDismissed';
-    var primary = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
-    // Location without sending the visitor's IP anywhere: the device time zone
-    var tz = '';
-    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-    var ptZones = ['America/Sao_Paulo', 'America/Bahia', 'America/Fortaleza', 'America/Recife', 'America/Belem',
-      'America/Maceio', 'America/Araguaina', 'America/Santarem', 'America/Manaus', 'America/Cuiaba',
-      'America/Campo_Grande', 'America/Porto_Velho', 'America/Boa_Vista', 'America/Rio_Branco',
-      'America/Eirunepe', 'America/Noronha', 'Europe/Lisbon', 'Atlantic/Azores', 'Atlantic/Madeira', 'Portugal'];
-    var ptPlace = ptZones.indexOf(tz) > -1 || tz.indexOf('Brazil/') === 0;
-    var ptLang = primary.indexOf('pt') === 0;
-    var preview = location.hash === '#pt-preview';
-    var dismissed = false;
-    try { dismissed = localStorage.getItem(key) === '1'; } catch (e) {}
-    if (((ptLang || ptPlace) && !dismissed) || preview) el.hidden = false;
-    el.querySelector('.lang-close').addEventListener('click', function () {
-      el.hidden = true;
-      try { localStorage.setItem(key, '1'); } catch (e) {}
-    });
-  })();
-  </script>
+  <!-- Portuguese banner disabled for now -->
 </body>
 </html>
