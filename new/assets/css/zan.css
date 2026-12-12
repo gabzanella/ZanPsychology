@@ -1091,3 +1091,8 @@ h2 { font-size: clamp(1.75rem, 3vw, 2.3rem); }
 .how-icons li::after { content: none; display: none; }
 .how-icons .hi { grid-row: 1 / span 2; grid-column: 1; width: 34px; height: 34px; border-radius: 50%; background: var(--white); color: var(--heather); display: flex; align-items: center; justify-content: center; }
 .how-icons .hi svg { width: 18px; height: 18px; }
+/* Phones: no tall gap between the intro text and the buttons */
+@media (max-width: 640px) {
+  .hero .actions { margin-top: 28px; }
+}
+.contact .btn-aub.btn-icon { display: inline-flex; align-items: center; justify-content: center; gap: .55em; }
