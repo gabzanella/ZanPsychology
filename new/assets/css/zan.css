@@ -1053,3 +1053,6 @@ nav a:hover { color: var(--white); text-decoration: underline; }
 p.student-card { grid-template-columns: auto 1fr; row-gap: 0; margin-bottom: 0; max-width: none; }
 p.student-card .sc-dot { grid-row: 1; }
 .student-card .sc-text a { color: #855f1d; font-family: var(--display); font-weight: 700; }
+
+/* Section headings: one size everywhere, small enough for "Psychological support" on one line */
+h2 { font-size: clamp(1.75rem, 3vw, 2.3rem); }
