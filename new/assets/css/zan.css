@@ -1050,3 +1050,6 @@ nav a:hover { color: var(--white); text-decoration: underline; }
 .fee-info li::before { content: none; }
 .fee-info strong { color: var(--ink); font-family: var(--display); }
 .split-head .student-card { margin-top: 24px; }
+p.student-card { grid-template-columns: auto 1fr; row-gap: 0; margin-bottom: 0; max-width: none; }
+p.student-card .sc-dot { grid-row: 1; }
+.student-card .sc-text a { color: #855f1d; font-family: var(--display); font-weight: 700; }
