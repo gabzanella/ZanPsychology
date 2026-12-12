@@ -1069,3 +1069,6 @@ h2 { font-size: clamp(1.75rem, 3vw, 2.3rem); }
 .for-list li { background: none; border: 0; border-radius: 0; padding: 10px 0; gap: 14px; }
 .for-list .fi { width: 36px; height: 36px; border-radius: 50%; }
 .for-list .fi svg { width: 19px; height: 19px; }
+/* Extension note: right under the line, one line, italic */
+.fees + .fee-extra { margin: -18px 0 20px; font-size: .86rem; font-style: italic; }
+@media (min-width: 1100px) { .fees + .fee-extra { white-space: nowrap; } }
