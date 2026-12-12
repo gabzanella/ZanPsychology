@@ -1034,3 +1034,9 @@ nav a:hover { color: var(--white); text-decoration: underline; }
 .t-st .footer { background: #30250f; }
 .doors .d-st i, .student-card .sc-dot { background: #f0c869; }
 @media (max-width: 640px) { .t-st .topbar .hero-bar { background: #9b7431; } }
+
+/* Fees: prices as a quiet note, not a headline */
+.price { font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
+.fees .per { font-size: .9rem; }
+.gp-fees dd { font-size: 1.05rem; font-weight: 700; }
+.creds li span { white-space: nowrap; }
