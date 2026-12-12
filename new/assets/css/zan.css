@@ -1064,3 +1064,8 @@ h2 { font-size: clamp(1.75rem, 3vw, 2.3rem); }
 #faq .scope { background: rgba(255,255,255,.6); margin-top: 22px; }
 .sec-intro-wide { max-width: none; }
 .split-head .note { margin-top: 22px; }
+/* Student list: icons as bullets, no boxes */
+.for-list { gap: 4px; }
+.for-list li { background: none; border: 0; border-radius: 0; padding: 10px 0; gap: 14px; }
+.for-list .fi { width: 36px; height: 36px; border-radius: 50%; }
+.for-list .fi svg { width: 19px; height: 19px; }
