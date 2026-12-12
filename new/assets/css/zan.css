@@ -1062,3 +1062,4 @@ h2 { font-size: clamp(1.75rem, 3vw, 2.3rem); }
 .student-card.therapy-card .sc-text a { color: #7d5a8c; }
 .fee-panel .btn-soft { margin-top: 10px; }
 #faq .scope { background: rgba(255,255,255,.6); margin-top: 22px; }
+.sec-intro-wide { max-width: none; }
