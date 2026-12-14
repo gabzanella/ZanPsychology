@@ -1975,3 +1975,5 @@ h2 {
   justify-content: center;
   gap: .55em
 }
+/* Student page: long title, slightly smaller on desktop */
+@media (min-width: 641px) { .t-st .hero h1 .h1-lead { font-size: clamp(2rem, 5.2vw, 3.2rem); } }
